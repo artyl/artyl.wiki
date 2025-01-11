@@ -1,4 +1,4 @@
-[Windows здесь](../windows)  
+[Windows здесь](windows)  
 [Искусство командной строки (the-art-of-command-line)](https://github.com/jlevy/the-art-of-command-line/blob/master/README-ru.md) - Читать до полного просветления  
 [awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps)  
 [Консольные утилиты Linux, которые смогут облегчить вам жизнь](https://habr.com/ru/post/487006)  
