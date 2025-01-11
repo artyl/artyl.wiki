@@ -1,1 +1,2 @@
-Welcome to the artyl wiki!
+[Windows hints](windows)  
+[Linux hints](linux)  
