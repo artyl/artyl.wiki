@@ -1,4 +1,4 @@
-[Linux здесь](../Ubuntu-and-linux-hints)
+[Linux здесь](Ubuntu-and-linux-hints)
 [Windows Commands полный список от автора](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands)  
 
 ### Запуск разных окон панели управления и консоль
